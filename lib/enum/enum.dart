@@ -283,7 +283,8 @@ enum DnsOverrideKey with OverrideKey {
   static const fallbackFilterSection = 'fallback-filter';
 
   /// What a subscription or file profile may override: nothing that names its
-  /// groups or rule sets, which change with every update.
+  /// groups or rule sets, which change with every update. `nameserver-policy`
+  /// is allowed for selector keys such as `geosite:cn`, which mihomo owns.
   static const normalProfileKeys = {
     listen,
     useHosts,
@@ -296,6 +297,7 @@ enum DnsOverrideKey with OverrideKey {
     fakeIpFilter,
     fakeIpFilterMode,
     defaultNameserver,
+    nameserverPolicy,
     nameserver,
     fallback,
     proxyServerNameserver,
